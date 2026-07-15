@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Navigation — AI工具精选导航</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container">
+    <h1 class="logo">🤖 AI Navigation</h1>
+    <p class="subtitle">AI工具精选导航 · 深度测评 · 持续更新</p>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="搜索AI工具名称、功能、用途..." autocomplete="off">
+    </div>
+    <p class="hint">已收录 <span id="productCount">0</span> 款AI产品 · 点击分类筛选 · 搜索关键词过滤</p>
+  </div>
+</header>
+
+<!-- Category Nav -->
+<nav class="category-nav" id="categoryNav">
+  <!-- JS动态生成 -->
+</nav>
+
+<!-- Product Grid -->
+<main class="container">
+  <div class="results-info" id="resultsInfo"></div>
+  <div class="product-grid" id="productGrid">
+    <!-- JS动态生成 -->
+  </div>
+  <div class="empty-state" id="emptyState" style="display:none;">
+    <p>😕 没有找到匹配的产品</p>
+    <p>试试其他关键词或分类</p>
+  </div>
+</main>
+
+<!-- About Section -->
+<section class="about" id="about">
+  <div class="container">
+    <h2>关于这个导航站</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>👋 我是<strong>郑浩文</strong>，暨南大学数字经济专业研究生，AI产品经理方向。</p>
+        <p>这个导航站是我系统研究AI产品生态的产物。收录的产品均为我日常使用的AI工具，标注"个人作品"的为我独立搭建的产品。<a href="#" class="link">FinSight 财报分析助手</a> — 基于Coze平台搭建的AI Agent，也是我的第一个AI产品项目。</p>
+        <p>本站全程使用 <strong>Cursor</strong> + <strong>Claude Code</strong> 进行AI辅助编程开发，验证了"AI时代的产品经理可以自己把产品做出来"这个假设。</p>
+      </div>
+      <div class="about-links">
+        <a href="#" class="btn-outline">📊 FinSight 财报分析助手</a>
+        <a href="https://github.com" class="btn-outline" target="_blank">📂 GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <p>持续更新中 · 最后更新：2026年7月 · 如有推荐或纠错欢迎联系</p>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
